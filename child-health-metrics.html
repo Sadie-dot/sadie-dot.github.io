@@ -51,7 +51,7 @@
 </div>
 <figure class="figure media lead doc wrap">
 <a class="zoom marked" href="assets/child-health/flow-scrappy.webp"><img src="assets/child-health/flow-scrappy.webp" width="680" height="900" alt="A hand-annotated flow diagram of five tracker screens. Screen 4, the medication question, and Screen 5, the combined confirmation, are circled in red."><svg class="marks" viewBox="0 0 680 900" aria-hidden="true"><g fill="none" stroke="#DC0000" stroke-width="4"><ellipse cx="402" cy="648" rx="128" ry="46"/><ellipse cx="350" cy="802" rx="268" ry="40"/></g></svg><span class="sr">(view full size)</span></a>
-<figcaption class="meta">I drew the client’s requested flow to show two problems they hadn’t seen.</figcaption>
+<figcaption class="meta">I drew the client’s requested flow to make two problems visible.</figcaption>
 </figure>
 <section class="outcome" aria-labelledby="outcome-label">
 <div class="wrap">
@@ -61,7 +61,7 @@
 </section>
 <section class="section wrap" aria-labelledby="problem">
 <h2 class="label" id="problem">Problem</h2>
-<p class="text">The client’s app had replaced paper for caregivers logging their children’s bowel movements, a key measure for the client’s investigational medicine. We had finished designing an updated version and were set to build when the client added a medication-use question. The new request carried two risks. The first was user confusion, because the medication question was to be answered once a night, but caregivers were expected to complete the stool tracker multiple times each day. The second was imprecise data, because a single confirmation asked about medication and stools together, preventing a statistician from telling the responses apart. A fix was needed before user acceptance testing, or the seven-figure project faced expensive rework and delay. The client hadn’t yet seen the conflict with their own end goal.</p>
+<p class="text">The client’s app had replaced paper for caregivers logging their children’s bowel movements, a key measure for the client’s investigational medicine. We had finished designing an updated version and were set to build when the client added a medication-use question. The new request carried two risks. The first was user confusion, because the medication question was to be answered once a night, but caregivers were expected to complete the stool tracker multiple times each day. The second was imprecise data, because a single confirmation asked about medication and stools together, preventing a statistician from telling the responses apart. A fix was needed before user acceptance testing, or the seven-figure project faced expensive rework and delay. The conflict with the client’s own goal was hard to see in a written request.</p>
 </section>
 <section class="section wrap" aria-labelledby="role">
 <h2 class="label" id="role">My role</h2>
@@ -74,10 +74,10 @@
 <caption class="sr">Five constraints on the fix and what each one meant</caption>
 <thead><tr><th scope="col">Constraint</th><th scope="col">What it meant</th></tr></thead>
 <tbody>
-<tr><td data-th="Constraint">The client needed a medication question,<br>but not in the way they requested</td><td data-th="What it meant">Keep the medication-use question, change how it’s asked</td></tr>
+<tr><td data-th="Constraint">The client needed a medication question,<br>worded and placed differently</td><td data-th="What it meant">Keep the medication-use question, change its wording and where it sits in the flow</td></tr>
 <tr><td data-th="Constraint">Engineers confirmed the user issue and flagged data inconsistencies</td><td data-th="What it meant">The design couldn’t be built as specified</td></tr>
 <tr><td data-th="Constraint">The clinical team advised on what data the client required</td><td data-th="What it meant">The client’s needs set the scope</td></tr>
-<tr><td data-th="Constraint">The direction came from the client, and it would have caused errors</td><td data-th="What it meant">The solution had to be one the client arrived at</td></tr>
+<tr><td data-th="Constraint">The request came from the client</td><td data-th="What it meant">The client had to be part of finding the fix</td></tr>
 <tr><td data-th="Constraint">Everything had to be resolved before UAT</td><td data-th="What it meant">Fix it now or face rework, delay, and costs</td></tr>
 </tbody>
 </table>
@@ -85,7 +85,7 @@
 <section class="section wrap" aria-labelledby="decision">
 <h2 class="label" id="decision">Guiding principle</h2>
 <blockquote class="quote"><p>Ask what the data is for before designing how to collect it.</p></blockquote>
-<p class="text">My first attempt to resolve the issue was to prompt self-discovery by the client. I asked them open-ended questions about how their request would work in practice, such as “How would data be reconciled if a caregiver answers YES and then NO, referring to the same day?” Their answers showed they didn’t yet recognize the incompatibility.</p>
+<p class="text">My first attempt was to ask open-ended questions about how the request would work in practice, such as “How would data be reconciled if a caregiver answers YES and then NO, referring to the same day?” The questions were too abstract, and the conflict stayed hidden.</p>
 <p class="text">My second attempt was to use flow diagrams. I diagrammed the flow the way a solutions architect had once walked me through a specification. Now the client could picture a user moving through their instructions. The problem I’d described became real, and the client became invested in solving it.</p>
 <p class="text">Then we hit a new problem. Every attempt to fix the design made the flow more complicated. After much back-and-forth, the flow was snarled even though the obstacle was visible to everyone: the medication question now sat first, asking about yesterday.</p>
 <div class="docs single media">
@@ -190,7 +190,7 @@
 </section>
 <section class="section wrap" aria-labelledby="differently">
 <h2 class="label" id="differently">Learning</h2>
-<p class="text">Next time, I’d start with the diagram. My initial attempt at a fix was unproductive, with open-ended questions that failed to help the client discover the issue themselves. The diagram did in one discussion what abstract clarification questions couldn’t in several.</p>
+<p class="text">Next time, I’d start with the diagram. My open-ended questions were too abstract to surface the issue. The diagram did in one discussion what the questions couldn’t in several.</p>
 </section>
 </article>
 </main>
